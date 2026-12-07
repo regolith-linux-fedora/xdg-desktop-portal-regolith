@@ -22,14 +22,14 @@ removes the old backend. It can be removed safely.
 
 %package -n xdg-desktop-portal-regolith-x11-config
 Summary:        Regolith X11 XDG Portal configuration file
-Requires:       xdg-desktop-portal
+Requires:       xdg-desktop-portal >= 1.20
 
 %description -n xdg-desktop-portal-regolith-x11-config
 Regolith X11 XDG Portal configuration file
 
 %package -n xdg-desktop-portal-regolith-wayland-config
 Summary:        Regolith Wayland XDG Portal configuration file
-Requires:       xdg-desktop-portal
+Requires:       xdg-desktop-portal >= 1.20
 
 %description -n xdg-desktop-portal-regolith-wayland-config
 Regolith Wayland XDG Portal configuration file
@@ -53,5 +53,5 @@ Regolith Wayland XDG Portal configuration file
 /usr/share/xdg-desktop-portal/regolith-wayland-portals.conf
 
 %changelog
-* Fri Nov 20 2026 Joseph Moon <joemoonmeta@meta.com> - 0.4.0-1
+* Sun Dec 06 2026 Joseph Moon <joemoonmeta@meta.com> - 0.4.0-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
